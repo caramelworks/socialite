@@ -1,0 +1,9 @@
+{
+  "name": "caramel/socialite",
+  "version": "0.1.0",
+  "description": "OAuth2 social authentication — GitHub, Google, and more",
+  "require": {},
+  "providers": ["caramel::socialite::SocialiteServiceProvider"],
+  "config": "config.hpp",
+  "migrations": []
+}
